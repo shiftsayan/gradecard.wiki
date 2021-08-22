@@ -1,4 +1,4 @@
-# Gradecard
+Gradecard is an open-source learning management system.
 
 ## Architecture Diagram
 
