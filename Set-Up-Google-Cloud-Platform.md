@@ -1,4 +1,4 @@
-Gradecard uses [Google Cloud Platform](https://cloud.google.com/) to sync data from the Gradecard Sheet to the individual Student Cards. In this step, we will create a Google Cloud Platform project, enable required APIs, and create credentials to use the APIs.
+Gradecard uses [Google Cloud Platform](https://cloud.google.com/) to sync data from the [Gradecard Sheet](https://github.com/shiftsayan/gradecard/wiki#gradecard-sheet) to the individual [Student Cards](https://github.com/shiftsayan/gradecard/wiki#student-cards). In this step, we will create a Google Cloud Platform project, enable required APIs, and create credentials to use the APIs.
 
 **Note:** Some institutions might turn off Google Cloud Platform for users. In this case, you will need to either contact your workspace admin or use a personal Google account.
 
