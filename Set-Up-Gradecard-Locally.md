@@ -1,4 +1,4 @@
-Gradecard is a command line application and runs in your [favorite terminal emulator](https://iterm2.com/). In this step, we will clone the repository locally and install all dependencies needed for Gradecard.
+Gradecard is a command line application and runs in your [favorite terminal emulator](https://iterm2.com/). In this step we will clone the repository locally and install all dependencies needed for Gradecard.
 
 1. Make sure you have [Python 3.7 or greater](https://www.python.org/downloads/) and the [pip](https://pypi.org/project/pip/) package management tool. Furthermore, these instructions assume that `python` and `pip` are aliased to their Python 3 counterparts.
 
