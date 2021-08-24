@@ -14,4 +14,4 @@ Gradecard uses [Google Cloud Platform](https://cloud.google.com/) to sync data f
 
 1. Run `python auth.py` and complete the authentication flow ignoring Google's safety warnings. These show up because the app has not been verified by Google.
 
-1. For large classes, Gradecard might be making a lot of API calls in a short period of time. Follow [these steps](https://cloud.google.com/compute/quotas#requesting_additional_quota) to request an increase in quota for Google Sheets API. 1000 read/write requests per minute are recommended amounts. In your request description mention that this project is for educational purposes.
+1. For large classes, Gradecard might be making a lot of API calls in a short period of time. Follow [these steps](https://cloud.google.com/compute/quotas#requesting_additional_quota) to request an increase in quota for Google Sheets API. 300 read/write requests per minute per user are recommended amounts. In your request description mention that this project is for educational purposes.
