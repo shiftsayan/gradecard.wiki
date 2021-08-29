@@ -10,7 +10,7 @@ Gradecard is an open-source learning management system.
 
 1. [Set Up Google Sheets and Google Drive](https://github.com/shiftsayan/gradecard/wiki/Set-Up-Google-Sheets-and-Google-Drive)
 
-1. Set Up Gradescope
+1. [Set Up Gradescope](https://github.com/shiftsayan/gradecard/wiki/Set-Up-Gradescope)
 
 1. Upload a Roster
 
