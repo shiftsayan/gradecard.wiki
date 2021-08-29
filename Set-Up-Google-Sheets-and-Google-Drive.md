@@ -11,3 +11,5 @@ Gradecard uses Google Sheets as its backend and frontend. Student data is stored
 1. Store the spreadsheet IDs for the Gradecard Sheet and the Base Student Card in the `GRADECARD_SPREADSHEET_ID` and `BASE_STUDENT_SPREADSHEET_ID` variables in `secrets.py`. The spreadsheet ID can be found in the URL (`https://docs.google.com/spreadsheets/d/<spreadsheet_id>/edit#gid=0`) of the sheets.
 
 1. Similarly, store the folder ID for the Student Cards folder in the `STUDENT_CARDS_FOLDER_ID` variable in `secrets.py`. The folder ID can also be found in the URL (`https://drive.google.com/drive/folders/<folder_id>`) of the folder.
+
+1. Repeat these steps for other agents such as TAs.
