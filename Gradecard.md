@@ -12,7 +12,7 @@ Gradecard is an open-source learning management system.
 
 1. [Set Up Gradescope](https://github.com/shiftsayan/gradecard/wiki/Set-Up-Gradescope)
 
-1. Upload a Roster
+1. [Upload a Roster](https://github.com/shiftsayan/gradecard/wiki/Upload-a-Roster)
 
 1. Generate Student Cards
 
