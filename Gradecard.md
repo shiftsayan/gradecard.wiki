@@ -29,3 +29,5 @@ Gradecard is an open-source learning management system.
 ### Gradecard Sheet
 
 ### Student Cards
+
+### TA Cards
