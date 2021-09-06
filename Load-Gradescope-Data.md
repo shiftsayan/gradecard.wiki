@@ -2,7 +2,7 @@ Gradecard can fetch assignment data from Gradescope and sync it to Gradecard She
 
 1. The configurations for each assignment are stored in INI files in `/config`.
 
-1. For each assignment, make a copy of `homework15251.ini`.
+1. For each assignment, make a copy of [`homework15251.ini`](https://github.com/shiftsayan/gradecard/blob/main/config/homework15251.ini).
 
 1. Replace "Homework 15251" with the name of the assignment as seen on Gradescope.
 
